@@ -7,13 +7,10 @@ export default {
   content: [
     "./index.html",
     "./src/pages/**/*.{ts,tsx}",
-    "./src/components/pergolados/**/*.{ts,tsx}",
     "./src/components/bezerro/**/*.{ts,tsx}",
     "./src/App.tsx",
-    "./src/components/Footer.tsx",
     "./src/components/PurchaseNotifications.tsx",
     "./src/components/ScrollAnimationWrapper.tsx",
-    "./src/components/TestimonialsSection.tsx",
     "./src/components/ui/button.tsx",
     "./src/components/ui/carousel.tsx",
     "./src/components/ui/dialog.tsx",
