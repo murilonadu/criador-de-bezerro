@@ -4,16 +4,17 @@ const HERO_IMAGE_WIDTH = 286;
 const HERO_IMAGE_HEIGHT = 369;
 
 const TestimonialsSection = () => {
-  const whatsappPrints = [
+    const whatsappPrints = [
     {
-      src: "/prova1.jpg",
+      src: "/bezerro1.png",
       alt: "Depoimento Seu Sebastião no WhatsApp"
     },
     {
-      src: "/prova2.jpg",
+      src: "/bezerro2.png",
       alt: "Depoimento Zé Carlos no WhatsApp"
     }
   ];
+
 
   const scrollToOffers = () => {
     const offersSection = document.getElementById('ofertas');
