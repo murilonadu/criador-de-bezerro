@@ -1,6 +1,4 @@
 import marceNeiroHero from "@/assets/bezerro/criador-frente.webp";
-import prova1 from "@/assets/mecanica/prova-1.webp";
-import prova2 from "@/assets/mecanica/prova-2.webp";
 
 const HERO_IMAGE_WIDTH = 286;
 const HERO_IMAGE_HEIGHT = 369;
@@ -8,12 +6,12 @@ const HERO_IMAGE_HEIGHT = 369;
 const TestimonialsSection = () => {
   const whatsappPrints = [
     {
-      src: prova1,
-      alt: "Depoimento de cliente no WhatsApp (a inserir)"
+      src: "/prova1.jpg",
+      alt: "Depoimento Seu Sebastião no WhatsApp"
     },
     {
-      src: prova2,
-      alt: "Depoimento de cliente no WhatsApp (a inserir)"
+      src: "/prova2.jpg",
+      alt: "Depoimento Zé Carlos no WhatsApp"
     }
   ];
 
@@ -33,7 +31,7 @@ const TestimonialsSection = () => {
     <section className="pt-8 pb-20 md:pt-12 bg-gradient-to-br from-[#fbf8f2] to-[#f1efe2] ">
       <div className="container mx-auto px-4">
         <div className="max-w-5xl mx-auto">
-          {/* Imagem do marceneiro + Botão original animado no topo */}
+          {/* Imagem do criador + Botão original animado no topo */}
           <div className="text-center mb-8">
             <img 
               src={marceNeiroHero} 
