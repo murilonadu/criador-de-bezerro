@@ -6,11 +6,11 @@ const HERO_IMAGE_HEIGHT = 369;
 const TestimonialsSection = () => {
     const whatsappPrints = [
     {
-      src: "/bezerro1.png",
+      src: "/bezerro1.jpg",
       alt: "Depoimento Seu Sebastião no WhatsApp"
     },
     {
-      src: "/bezerro2.png",
+      src: "/bezerro2.jpg",
       alt: "Depoimento Zé Carlos no WhatsApp"
     }
   ];
